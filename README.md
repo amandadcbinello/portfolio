@@ -1,2 +1,6 @@
-# portfolio
-Portfólio e currículo de Amanda Binello, Product Designer (UI/UX) com +7 anos em discovery, design systems e produtos transacionais. PDFs para download.
+# Amanda Binello · Product Designer
+
+- **Portfólio:** Amanda_Binello_-_Portfolio.pdf
+- **Currículo:** Amanda_Binello_Curriculo.pdf
+
+[LinkedIn](https://www.linkedin.com/in/amandabinello/) | [E-mail](mailto:amandadcbinello@gmail.com)
